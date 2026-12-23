@@ -4,8 +4,11 @@ This project is developed as part of an Agile practical assignment to understand
 collaboration and version control.
 ## Team Members
 Dipali Shinde
+
 Vaishnavi Jaybhaye
+
 Puja Pawar
+
 Puja Walunj
 ## Tools Used
 - GitHub
